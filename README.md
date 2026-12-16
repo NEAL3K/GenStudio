@@ -17,7 +17,7 @@
 需要 Node.js 18 或更高版本。
 
 ```bash
-git clone <本仓库地址> GenStudio
+git clone https://github.com/NEAL3K/GenStudio.git
 cd GenStudio
 cp .env.example .env     # 填入 WAVESPEED_API_KEY / SPICY_API_KEY，也可以之后在网页设置里填
 node server.js
