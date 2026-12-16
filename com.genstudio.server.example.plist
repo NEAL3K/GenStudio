@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- 常驻服务模板：__NODE__ 换成 node 的绝对路径（command -v node），__DIR__ 换成 GenStudio 目录。
+     一键生成见 MCP.md「运行方式」。 -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.genstudio.server</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/caffeinate</string>
+    <string>-i</string>
+    <string>__NODE__</string>
+    <string>server.js</string>
+    <string>--no-open</string>
+  </array>
+  <key>WorkingDirectory</key><string>__DIR__</string>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>StandardOutPath</key><string>__DIR__/server.log</string>
+  <key>StandardErrorPath</key><string>__DIR__/server.log</string>
+</dict>
+</plist>

@@ -1,0 +1,9 @@
+{
+  "name": "genstudio",
+  "private": true,
+  "version": "2.0.0",
+  "description": "GenStudio: local image generation client for WaveSpeed and SpicyAPI (text-to-image + edit), with an MCP server. Zero dependencies.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

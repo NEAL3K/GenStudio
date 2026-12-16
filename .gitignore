@@ -1,0 +1,47 @@
+# ---- 密钥 ----
+.env
+.env.*
+!.env.example
+
+# ---- 生成结果、上传、缓存（体积大，且是个人数据）----
+outputs/
+uploads/
+clipboard/
+*.log
+
+# ---- 素材库：版权归原作者，不随仓库分发（获取方式见 README）----
+素材库/
+
+# ---- PoseWear：独立的第三方项目，不随仓库分发 ----
+posewear/
+
+# ---- 个人数据：程序首次运行会自动生成 ----
+presets.json
+preset_history/
+library_state.json
+style_memory.json
+
+# ---- 本地专用配置 ----
+# 给 agent 的个人指令（仓库里的说明见 README.md / MCP.md / UseGuide.example.md）
+CLAUDE.md
+CLAUDE.md.disabled
+CLAUDE.local.md
+AGENTS.md
+.claude/settings.local.json
+# 自己的生图工作流（仓库里提供 UseGuide.example.md）
+/UseGuide.md
+# 本机常驻服务配置（仓库里提供 com.genstudio.server.example.plist）
+com.genstudio.server.plist
+
+# ---- 根目录的零散图片、笔记 ----
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp
+/*.txt
+
+# ---- 系统 / 编辑器 ----
+.DS_Store
+node_modules/
+.vscode/
+.idea/
